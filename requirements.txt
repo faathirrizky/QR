@@ -1,0 +1,15 @@
+# QR Code Generator Requirements
+# Install with: pip install -r requirements.txt
+
+# Core QR code generation library
+qrcode[pil]==7.4.2
+
+# Image processing library for QR code styling
+Pillow==10.0.1
+
+# Optional: For enhanced image processing (if needed later)
+# opencv-python==4.8.1.78
+
+# Optional: For GUI version (if you want to add tkinter GUI later)
+# tkinter is built-in with Python, no installation needed
+flask
